@@ -1,0 +1,51 @@
+/* 
+  Importar fuentes de Google Fonts
+  - Orbitron: Fuente futurista para títulos (efecto neón)
+  - Rajdhani: Fuente moderna y legible para texto general
+*/
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600;700&display=swap');
+
+/* Reset CSS: Eliminar márgenes y padding por defecto del navegador */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 
+  Estilos globales del body
+  - Fondo oscuro (#0a0e27) para el tema neón
+  - Gradientes radiales para crear efectos de luz/brillo
+  - Color de texto claro para contraste
+*/
+body {
+  font-family: 'Rajdhani', sans-serif; /* Fuente por defecto */
+  background: #0a0e27; /* Color de fondo oscuro */
+  /* 
+    Gradientes radiales para crear efectos de "luz" en el fondo
+    Simulan luces neón en diferentes posiciones
+  */
+  background-image: 
+    radial-gradient(circle at 20% 50%, rgba(138, 43, 226, 0.15) 0%, transparent 50%),
+    radial-gradient(circle at 80% 80%, rgba(0, 191, 255, 0.15) 0%, transparent 50%),
+    radial-gradient(circle at 40% 20%, rgba(255, 20, 147, 0.1) 0%, transparent 50%);
+  min-height: 100vh; /* Altura mínima de toda la ventana */
+  color: #e0e0e0; /* Color de texto gris claro */
+  overflow-x: hidden; /* Ocultar scroll horizontal */
+}
+
+/* Contenedor principal de la aplicación */
+#app {
+  min-height: 100vh; /* Ocupar toda la altura de la ventana */
+  position: relative; /* Para posicionar elementos hijos de forma absoluta */
+}
+
+/* 
+  Contenedor del contenido principal
+  padding-top: 90px para dejar espacio al navbar fijo
+  min-height: calc(100vh - 90px) para ocupar el resto de la pantalla
+*/
+main {
+  padding-top: 90px; /* Espacio para el navbar fijo */
+  min-height: calc(100vh - 90px); /* Altura mínima: ventana completa menos navbar */
+}

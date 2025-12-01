@@ -1,0 +1,124 @@
+{
+    "questions": [
+        {
+            "id": 1,
+            "audioUrl": "/audio/nct_dream_beat_it_up.mp3",
+            "question": "Adivina la canción",
+            "answers": [
+                "Beatbox",
+                "Hot Sauce",
+                "Beat It Up",
+                "We Go Up"
+            ],
+            "correctAnswer": 2
+        },
+        {
+            "id": 2,
+            "audioUrl": "/audio/nct_dream_anl.mp3",
+            "question": "Adivina la canción",
+            "answers": [
+                "To My First",
+                "ANL",
+                "Dive Into You",
+                "My First and Last"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": 3,
+            "audioUrl": "/audio/nct_dream_box.mp3",
+            "question": "Adivina la canción",
+            "answers": [
+                "BOX",
+                "Hello Future",
+                "Ridin’",
+                "Chewing Gum"
+            ],
+            "correctAnswer": 0
+        },
+        {
+            "id": 4,
+            "audioUrl": "/audio/nct_dream_dear_dream.mp3",
+            "question": "Adivina la canción",
+            "answers": [
+                "Dear DREAM",
+                "Rainbow",
+                "Irreplaceable",
+                "Bye My First…"
+            ],
+            "correctAnswer": 0
+        },
+        {
+            "id": 5,
+            "audioUrl": "/audio/nct_dream_dreaming.mp3",
+            "question": "Adivina la canción",
+            "answers": [
+                "Dreaming",
+                "Glitch Mode",
+                "Trigger the Fever",
+                "Better Than Gold"
+            ],
+            "correctAnswer": 0
+        },
+        {
+            "id": 6,
+            "audioUrl": "/audio/nct_dream_icantfeelanything.mp3",
+            "question": "Adivina la canción",
+            "answers": [
+                "Rewind",
+                "I Can’t Feel Anything",
+                "Boom",
+                "Best Friend"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": 7,
+            "audioUrl": "/audio/nct_dream_never_goodbye.mp3",
+            "question": "Adivina la canción",
+            "answers": [
+                "Never Goodbye",
+                "Candle Light",
+                "My Youth",
+                "Life Is Still Going On"
+            ],
+            "correctAnswer": 0
+        },
+        {
+            "id": 8,
+            "audioUrl": "/audio/nct_dream_no_escape.mp3",
+            "question": "Adivina la canción",
+            "answers": [
+                "No Escape",
+                "Drippin’",
+                "119",
+                "Don’t Need Your Love"
+            ],
+            "correctAnswer": 0
+        },
+        {
+            "id": 9,
+            "audioUrl": "/audio/nct_dream_quiet_down.mp3",
+            "question": "Adivina la canción",
+            "answers": [
+                "Quiet Down",
+                "Countdown",
+                "ANL",
+                "Replay"
+            ],
+            "correctAnswer": 0
+        },
+        {
+            "id": 10,
+            "audioUrl": "/audio/nct_dream_saturday_drip.mp3",
+            "question": "Adivina la canción",
+            "answers": [
+                "Saturday Drip",
+                "Candy",
+                "Better Than Gold",
+                "GO"
+            ],
+            "correctAnswer": 0
+        }
+    ]
+}
